@@ -1,5 +1,4 @@
 :root {
-  color-scheme: dark;
   --bg: #120004;
   --fg: #f0e6e8;
   --link: #bc6779;
@@ -118,16 +117,18 @@ footer img {
 /* ---------- album page ------------ */
 
 .album-container {
-  display: flex;
-  flex-direction: row;
-  gap: 2.5rem;
-  align-items: flex-start;
   margin: 2rem auto;
   max-width: 100%;
+  font-size: 0;
+  text-align: left;
 }
 
 .album-media {
-  flex: 0 0 300px;
+  display: inline-block;
+  vertical-align: top;
+  width: 300px;
+  margin: 0 30px 0 0;
+  font-size: 14px;
 }
 
 .album-main-cover {
@@ -140,7 +141,11 @@ footer img {
 }
 
 .album-info {
-  flex: 1;
+  display: inline-block;
+  vertical-align: top;
+  width: calc(99% - 340px);
+  text-align: left;
+  font-size: 14px;
 }
 
 .album-info h2 {
@@ -163,17 +168,18 @@ footer img {
 /*Responsive*/
 @media (max-width: 650px) {
   .album-container {
-    flex-direction: column;
-    align-items: center;
-    gap: 1.5rem;
+    text-align: center;
   }
 
   .album-media {
-    flex: 0 0 250px;
+    display: block;
     width: 250px;
+    margin: 0 auto 1.5rem;
   }
 
   .album-info {
+    display: block;
+    width: auto;
     text-align: center;
   }
 }
@@ -186,16 +192,19 @@ footer img {
   padding: 0;
   margin: 2rem auto;
   max-width: 100%;
-
-
-  display: grid;
-
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 2.5rem 1.5rem;
+  font-size: 0;
+  text-align: center;
 }
 
 .album-grid li {
+  display: inline-block;
+  vertical-align: top;
+  width: 30%;
+  min-width: 200px;
+  max-width: 220px;
+  margin: 0 1% 2.5rem;
   text-align: center;
+  font-size: 14px;
 }
 
 .album-grid li a {
@@ -230,6 +239,15 @@ footer img {
   color: var(--link);
   margin: 0;
   max-width: 100%;
+}
+
+@media (max-width: 720px) {
+  .album-grid li {
+    display: block;
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto 2rem;
+  }
 }
 
 /* ---------- recipes page ------------ */
