@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ooo</title>
+    <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
+</head>
+
+<body>
+   <header>
+        <h1>
+            <a href="{{ get_url(path='') }}">
+                <span id="z-0">da</span><span id="z-1">playa</span><span id="z-2">shack</span>
+            </a>
+        </h1>
+
+        <nav aria-label="Main navigation">
+            <a href="{{ get_url(path='') }}">*racine*</a>
+            <a href="{{ get_url(path='cd-binder/') }}">cd binder</a>
+            <a href="{{ get_url(path='recipes/') }}">recipes</a>
+        </nav>
+    </header>
+    <main>
+        {% block content %}{% endblock content %}
+    </main>
+    <footer>
+        <img src="{{ get_url(path='media/lujo.png') }}" alt="lujo">
+        <p>by lujo</p>
+        <p>following <a href="https://smolweb.org">smolweb</a> philosophy (again, thanks to az4aaz)</p>
+    </footer>
+</body>
+
+</html>
