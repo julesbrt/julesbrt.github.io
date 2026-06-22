@@ -1,5 +1,15 @@
 {% extends "base.html" %}
-{% block title %}{{ config.title }}{% endblock title %}
+
+{% block title %}
+  {% if page.title %}{{ page.title }}
+  {% elif section.title %}{{ section.title }}
+  {% else %}{{ config.title }}{% endif %}
+{% endblock title %}
+
 {% block content %}
+  {% if page.content %}
+    {{ page.content | safe }}
+  {% elif section.content %}
     {{ section.content | safe }}
+  {% endif %}
 {% endblock content %}
