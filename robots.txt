@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+Allow: /
+Sitemap: https://daplayashack.brutschy.fr/sitemap.xml
