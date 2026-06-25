@@ -17,9 +17,9 @@ path = "cd-binder/albums/RHCP-Californication"
 
 <p class="album-meta">Red Hot Chili Peppers &bull; 1999</p>
 
-Classique parmis les classiques.
+An absolute classic. John Frusciante’s return for the band's 7th album, and easily the most famous one in the RHCP discography. It’s packed with bangers, including 3 that have over a billion streams on streaming platforms (Scar Tissue, Otherside, and Californication). Chad Smith’s playing style heavily shaped my drumming vocabulary, especially with his nuances and how he uses space. Flea and Frusciante’s funky, groovy riffs are a pure joy to jam along to.
+Rock and funk, introspective yet lighthearted themes, a truly complete album.
 
-g pas encore rédigé promis ça arrive.
-
+Personal favorite : I Like Dirt
   </div>
 </div>
